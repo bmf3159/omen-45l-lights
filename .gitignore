@@ -1,0 +1,8 @@
+*.exe
+settings.txt
+bin/
+obj/
+.vs/
+*.user
+*.suo
+Thumbs.db
